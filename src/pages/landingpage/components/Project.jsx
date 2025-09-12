@@ -10,7 +10,7 @@ import img1 from "../../../../public/assets/images/oracle.png";
 import img3 from "../../../../public/assets/images/resturent.png";
 import img4 from "../../../../public/assets/images/redux.png";
 import img5 from "../../../../public/assets/images/to-do.png";
-import img6 from "../../../../public/assets/images/form.png";
+import img6 from "../../../../public/assets/images/bulalo.jpg";
 
 const projects = [
   {
@@ -31,6 +31,15 @@ const projects = [
     github: "",
     // Use the imported image if you imported it, otherwise keep the direct public path
     image: "/assets/images/2025-06-21.png",
+  },
+  {
+    title: "Bula Lo - Service Booking Platform",
+    description:
+      "A modern service booking platform where users can explore, connect, and book different services with ease. The website features responsive design, smooth navigation, and an engaging UI for a seamless user experience.",
+    techStack: ["JavaScript", "React.js", "Tailwind CSS"],
+    liveLink: "https://bula-lo.vercel.app/",
+    github: "https://github.com/Ahmad-Shahzada/BulaLo", // agar GitHub link ho
+    image: img6, // apne assets me image ka naam set kar lena
   },
   {
     title: "Restaurant UI Design",
@@ -59,15 +68,7 @@ const projects = [
     github: "https://github.com/Ahmad-Shahzada/to-do-app",
     image: img5,
   },
-  {
-    title: "User Registration Form",
-    description:
-      "A robust user registration form complete with client-side input validation, ensuring data integrity and a smooth user experience.",
-    techStack: ["React", "JAVASCRIPT", "Tailwind CSS"],
-    liveLink: "https://form-six-kohl.vercel.app/",
-    github: "https://github.com/Ahmad-Shahzada/form/tree/main",
-    image: img6,
-  },
+
 ];
 
 export default function ProjectCard() {
@@ -169,7 +170,7 @@ export default function ProjectCard() {
                           className="absolute inset-0 bg-white opacity-10 blur-xl z-0"
                           aria-hidden="true"
                         ></span>
-                      </motion.a> 
+                      </motion.a>
 
                       {project.github && ( // Only show GitHub button if link exists
                         <motion.a

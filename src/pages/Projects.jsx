@@ -27,6 +27,15 @@ const projects = [
     // Use the imported image if you imported it, otherwise keep the direct public path
     image: "/assets/images/2025-06-21.png",
   },
+   {
+      title: "Bula Lo - Service Booking Platform",
+      description:
+        "A modern service booking platform where users can explore, connect, and book different services with ease. The website features responsive design, smooth navigation, and an engaging UI for a seamless user experience.",
+      techStack: ["JavaScript", "React.js", "Tailwind CSS"],
+      liveLink: "https://bula-lo.vercel.app/",
+      github: "https://github.com/Ahmad-Shahzada/BulaLo", // agar GitHub link ho
+      image: "/assets/images/bulalo.jpg",
+    },
   {
     title: "Modern E-commerce Platform", // More descriptive title
     description:
